@@ -1,0 +1,5 @@
+{
+  "name": "Zip2Dev",
+  "description": "Transform messy ZIP projects into organized, professional development structures ready for VS Code.",
+  "requestFramePermissions": []
+}
